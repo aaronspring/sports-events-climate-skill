@@ -80,3 +80,7 @@ GitHub and set **Settings → Pages → Source → GitHub Actions**.
 ## License
 
 MIT
+
+## Author
+
+Built by [Aaron Spring](https://aaronspring.github.io/), freelance geospatial cloud data engineer (weather forecasts, xarray, Zarr and Icechunk).
